@@ -81,4 +81,49 @@
       if (reduceMotion.matches) el.classList.add("is-visible");
     });
   });
+  const sendBtn = document.getElementById("sendBtn");
+const userInput = document.getElementById("userInput");
+const chatBox = document.getElementById("chatBox");
+
+function musaReply(message) {
+  const text = message.toLowerCase();
+
+  if (text.includes("pintura")) {
+    return "La pintura puede ser una conversación silenciosa entre color y emoción.";
+  }
+
+  if (text.includes("fotografía")) {
+    return "La luz siempre cuenta una historia antes que la cámara.";
+  }
+
+  if (text.includes("arte")) {
+    return "El arte suele empezar cuando alguien se atreve a experimentar.";
+  }
+
+  return "Qué interesante... cuéntame más sobre esa idea creativa.";
+}
+
+sendBtn.addEventListener("click", () => {
+  const message = userInput.value.trim();
+
+  if (!message) return;
+
+  const userMessage = document.createElement("div");
+  userMessage.classList.add("message", "user");
+  userMessage.textContent = message;
+
+  chatBox.appendChild(userMessage);
+
+  const musaMessage = document.createElement("div");
+  musaMessage.classList.add("message", "musa");
+
+  musaMessage.textContent = musaReply(message);
+
+  setTimeout(() => {
+    chatBox.appendChild(musaMessage);
+    chatBox.scrollTop = chatBox.scrollHeight;
+  }, 600);
+
+  userInput.value = "";
+});
 })();
