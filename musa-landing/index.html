@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Musa AI — asistente de inteligencia artificial para arte, artesanía e inspiración creativa."
+    />
+    <title>Musa AI — Arte, artesanía e inspiración</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" id="inicio">
+      <nav class="navbar" aria-label="Principal">
+        <a href="#inicio" class="logo">
+          <span class="logo__mark" aria-hidden="true"></span>
+          <span class="logo__text">Musa AI</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-panel"
+          aria-label="Abrir menú"
+        >
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+
+        <div class="nav-panel" id="nav-panel">
+          <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#que-es">Qué es</a></li>
+            <li><a href="#categorias">Categorías</a></li>
+            <li><a class="nav-cta" href="#cta">Empezar</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <p class="hero__eyebrow reveal" data-reveal>Asistente creativo</p>
+          <h1 id="hero-title" class="hero__title reveal" data-reveal>
+            Donde la curiosidad<br />
+            <span class="hero__title-accent">encuentra forma</span>
+          </h1>
+          <p class="hero__lead reveal" data-reveal>
+            Musa AI acompaña tu taller, tu estudio y tu mirada: pintura,
+            fotografía, artesanía e historia del arte, con un tono tranquilo e
+            inspirador.
+          </p>
+          <div class="hero__actions reveal" data-reveal>
+            <a class="btn btn--primary" href="#que-es">Descubrir Musa</a>
+            <a class="btn btn--ghost" href="#categorias">Ver categorías</a>
+          </div>
+        </div>
+        <div class="hero__scroll" aria-hidden="true">
+          <span class="hero__scroll-line"></span>
+        </div>
+      </section>
+
+      <section class="section about" id="que-es">
+        <div class="section__container">
+          <header class="section__head reveal" data-reveal>
+            <p class="section__eyebrow">Qué es Musa AI</p>
+            <h2 class="section__title">Una musa digital para tu oficio</h2>
+          </header>
+          <div class="about__grid">
+            <div class="about__copy reveal" data-reveal>
+              <p>
+                Musa AI es un asistente de inteligencia artificial pensado para
+                negocios y personas que viven del arte y la artesanía. Responde
+                con claridad cuando buscas técnica, contexto o una chispa de
+                ideas —sin sustituir el tacto de las manos ni el juicio del
+                maestro artesano.
+              </p>
+              <p>
+                Prioriza la honestidad, la utilidad práctica y un estilo de
+                conversación cercano: para que crear se sienta posible, ligero y
+                disfrutable.
+              </p>
+            </div>
+            <aside class="about__aside reveal" data-reveal>
+              <blockquote class="about__quote">
+                “Que te sientas capaz de experimentar, con una guía serena a tu
+                lado.”
+              </blockquote>
+              <ul class="about__pillars">
+                <li>Respuestas útiles y prudentes</li>
+                <li>Tono inspirador, nunca rígido</li>
+                <li>Listo para integrarse con herramientas y APIs</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section categories" id="categorias">
+        <div class="section__container">
+          <header class="section__head section__head--center reveal" data-reveal>
+            <p class="section__eyebrow">Categorías</p>
+            <h2 class="section__title">Cuatro caminos creativos</h2>
+            <p class="section__subtitle">
+              Pregunta, aprende o deja que la conversación te sorprenda en el
+              terreno que elijas.
+            </p>
+          </header>
+
+          <div class="cards">
+            <article class="card reveal" data-reveal>
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+                  <path
+                    d="M8 38c8-18 14-22 32-28"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <circle cx="14" cy="14" r="6" stroke="currentColor" stroke-width="1.5" />
+                  <path
+                    d="M26 20l10 10M30 16l10 10"
+                    stroke="currentColor"
+                    stroke-width="1.2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">Pintura</h3>
+              <p class="card__text">
+                Color, composición, materiales y cuidado de la obra —de lo
+                básico a matices avanzados.
+              </p>
+            </article>
+
+            <article class="card reveal" data-reveal>
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+                  <rect
+                    x="10"
+                    y="14"
+                    width="28"
+                    height="22"
+                    rx="3"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                  <circle cx="24" cy="25" r="6" stroke="currentColor" stroke-width="1.5" />
+                  <path
+                    d="M16 12h16"
+                    stroke="currentColor"
+                    stroke-width="1.2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">Fotografía</h3>
+              <p class="card__text">
+                Luz, encuadre y narrativa visual para retratar el mundo con
+                intención.
+              </p>
+            </article>
+
+            <article class="card reveal" data-reveal>
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+                  <path
+                    d="M12 34l8-20 6 12 4-8 6 16"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M8 38h32"
+                    stroke="currentColor"
+                    stroke-width="1.2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">Artesanía</h3>
+              <p class="card__text">
+                Procesos, materiales y tradiciones —del boceto al acabado con
+                sentido.
+              </p>
+            </article>
+
+            <article class="card reveal" data-reveal>
+              <div class="card__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+                  <path
+                    d="M10 38V18l14-8 14 8v20"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M24 10v28M10 28h28"
+                    stroke="currentColor"
+                    stroke-width="1.2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="card__title">Historia del arte</h3>
+              <p class="card__text">
+                Movimientos, obras y contexto para enriquecer tu mirada
+                contemporánea.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta" id="cta" aria-labelledby="cta-title">
+        <div class="cta__panel reveal" data-reveal>
+          <div class="cta__glow" aria-hidden="true"></div>
+          <h2 id="cta-title" class="cta__title">¿Listo para crear con calma?</h2>
+          <p class="cta__text">
+            Integra Musa AI en tu espacio creativo y ofrece a tu comunidad un
+            compañero sereno para preguntas, ideas y aprendizaje.
+          </p>
+          <a class="btn btn--primary btn--lg" href="#inicio">Volver arriba</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="logo__mark logo__mark--footer" aria-hidden="true"></span>
+          <span class="footer__name">Musa AI</span>
+        </div>
+        <p class="footer__tagline">
+          Arte · Artesanía · Inspiración — con elegancia y rigor.
+        </p>
+        <p class="footer__legal">© <span id="year"></span> Musa AI. Proyecto demo.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
